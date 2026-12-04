@@ -9,3 +9,5 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 mean_price, median_price = analyze_prices(bike_prices)
+print("Medelpris:", mean_price)
+print("Medianpris:", median_price)
