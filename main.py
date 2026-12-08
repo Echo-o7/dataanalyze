@@ -25,5 +25,6 @@ elif part_path == "2":
     print("\nMedel speltiden :", game_hours_avrage)
     print("\nSpeltids median :", game_hours_middle_)
     print("\nVanligaste speltid :", game_hours_common)
-
+elif part_path == "3":
+    None
 print("")
