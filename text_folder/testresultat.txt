@@ -1,28 +1,41 @@
+- Test 1 -
+
 1) Kör main.py två gånger. Blir de första tio värdena likadana?
 1.1) Nej, det är inte lika alls
+
 2) Ändra antalet genererade värden från 100 till 20. Vad ska len(data) visa? Kontrollera.
 2.1) Mindre antal och en mer ojämn diagram, för det är färre tal som gör det jämt
+
 3) Ändra intervallet till 50–60. Kontrollera att de genererade värdena ligger inom intervallet.
 3.1) De ligger inom intervallet
-4) Återställ därefter till 100 värden mellan 0 och 100.
-4.1) Klart
+3.2) Återställ därefter till 100 värden mellan 0 och 100
+3.2.1) Klart
 
-5) Kör programmet och kontrollera att histogrammet öppnas.
-5.1) Ja, den öppnar fint vilket den har gjort hela tiden
-6) Ändra bins från 10 till 5 och sedan 20. Vad ändras i bilden? Har själva datamängden ändrats?
-6.1) Det ändrar hur många posisioner det finns att använda på x-axeln
-7) Generera 1 000 värden i stället för 100. Hur förändras histogrammets utseende?
-7.1) Det är mycket mer jämt mellan de olika posisioner på x-axeln 
-8) Ändra intervallet från 0–100 till 0–10. Vad händer med x-axeln?
-8.1) Den blir mycket mindre när färre posisioner på x-axeln finns
-9) Återställ till 100 värden mellan 0 och 100 samt 10 stapelintervall.
-9.1) Klart
+- Test 2 -
 
-10) Vilken fil bestämmer vilka data som skapas?
-10.1) data.py skapar data, diagram.py håller i funktionen som skapar diagrammet, main.py tar sedan båda och kör de båda så vi får ett diagram
-11) Vilken fil bestämmer hur diagrammet ser ut?
-11.1) diagram.py bestämmer också hur diagrammet ska se ut, så om man vill ändra utseende på diagrammet så ändrar man diagram.py
-12) Varför skickas data till visa_histogram(data) i stället för att skapa en ny datamängd i diagram.py?
-12.1) för man vill att diagrammet vissar samma data som har slumpats fram, om vi gjorde det och hade något som sa datan så skulle diagrammet inte vissa samma sak som sägs
-13) Vad är skillnaden mellan att returnera data och att skriva ut data med print()?
-13.1) print bara skriver vad den får, vilket har bara en användning, medan return ger en variabel data att ta med sig
+4) Kör programmet och kontrollera att histogrammet öppnas.
+4.1) Ja, den öppnar fint vilket den har gjort hela tiden
+4.2) Ändra bins från 10 till 5 och sedan 20. Vad ändras i bilden? Har själva datamängden ändrats?
+4.2.1) Det ändrar hur många posisioner det finns att använda på x-axeln
+
+5) Generera 1 000 värden i stället för 100. Hur förändras histogrammets utseende?
+5.1) Det är mycket mer jämt mellan de olika posisioner på x-axeln 
+
+6) Ändra intervallet från 0–100 till 0–10. Vad händer med x-axeln?
+6.1) Den blir mycket mindre när färre posisioner på x-axeln finns
+6.2) Återställ till 100 värden mellan 0 och 100 samt 10 stapelintervall.
+6.2.1) Klart
+
+- Test 3 -
+
+7) Vilken fil bestämmer vilka data som skapas?
+7.1) data.py skapar data, diagram.py håller i funktionen som skapar diagrammet, main.py tar sedan båda och kör de båda så vi får ett diagram
+
+8) Vilken fil bestämmer hur diagrammet ser ut?
+8.1) diagram.py bestämmer också hur diagrammet ska se ut, så om man vill ändra utseende på diagrammet så ändrar man diagram.py
+
+9) Varför skickas data till visa_histogram(data) i stället för att skapa en ny datamängd i diagram.py?
+9.1) för man vill att diagrammet vissar samma data som har slumpats fram, om vi gjorde det och hade något som sa datan så skulle diagrammet inte vissa samma sak som sägs
+
+10) Vad är skillnaden mellan att returnera data och att skriva ut data med print()?
+10  .1) print bara skriver vad den får, vilket har bara en användning, medan return ger en variabel data att ta med sig
