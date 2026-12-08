@@ -1,6 +1,5 @@
 import diagram
 import data
-import statistics
 import random as ran
 import matplotlib.pyplot as plt
 from diagram import show_histogram
