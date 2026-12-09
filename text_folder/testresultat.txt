@@ -1,26 +1,49 @@
-11) 
+-  1  -
+
+11) Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
 11.1) 
-12) 
+
+12) Vilket av de tre måtten förändrades mest?
 12.1) 
-13) 
+12.2) Varför?
+12.2.1)
+
+13) Kan du beskriva en ”typisk spelare” med bara ett medelvärde? Motivera med ditt histogram.
 13.1) 
-14) 
+
+14) Vad händer med typvärdet om många olika speltider förekommer lika ofta?
 14.1) 
 
-15) 
-15.1) 
-16) 
-16.1) 
-17) 
-17.1) 
-18) 
+-  2  -
 
+15) Vilken attraktion hade störst standardavvikelse?
+15.1) 
+15.2) Hur syns det i histogrammet?
+15.2.1)
+
+16) Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
+16.1) 
+
+17) Vilken tid måste en spelare ungefär klara för att tillhöra de snabbaste 10 procenten?
+17.1) 
+17.2) Vilken percentil använde du?
+17.2.1)
+
+18) Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
 18.1) 
-19) 
+
+-  3  -
+
+19) Hur skiljer sig diagrammet med oberoende data från diagrammet med ett konstruerat samband?
 19.1) 
-20) 
+
+20) Vad händer om du ökar den slumpmässiga variationen?
 20.1) 
-21) 
-21.1) 
-22) 
+
+21) Visar diagrammet att pizza orsakar bättre provresultat? 
+21.1)
+21.2) Varför eller varför inte?
+21.2.1)
+
+22) Skulle det vara rimligt att använda dina konstruerade data för att förutsäga riktiga elevers provresultat? Motivera.
 22.1) 
