@@ -20,10 +20,10 @@ if part_path == "1":
     print("\nCyklarnas medianpris:", median_price)
     print("\nCyklarnas typvärde :", common_price)
 elif part_path == "2":
-    game_hours, game_hours_avrage, game_hours_middle_, game_hours_common = statistics.analyze_game_hours()
+    game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistics.analyze_game_hours()
     print("Alla speltid :", game_hours)
     print("\nMedel speltiden :", game_hours_avrage)
-    print("\nSpeltids median :", game_hours_middle_)
+    print("\nSpeltids median :", game_hours_middle)
     print("\nVanligaste speltid :", game_hours_common)
 elif part_path == "3":
     None

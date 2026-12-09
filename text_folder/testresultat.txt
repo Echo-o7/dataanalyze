@@ -1,7 +1,7 @@
 -  1  -
 
 11) Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
-11.1) 
+11.1) före hade : 15.57 som mean, 
 
 12) Vilket av de tre måtten förändrades mest?
 12.1) 
