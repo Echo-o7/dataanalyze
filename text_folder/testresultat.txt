@@ -1,12 +1,12 @@
 -  1  -
 
 11) Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
-11.1) före hade : 15.57 som mean, 
+11.1) före hade 17.43 som mean, 17.5 som median, 21 som mode | efter har ~19.90 som mean, 19.0 som median, 10 som mode
 
 12) Vilket av de tre måtten förändrades mest?
-12.1) 
+12.1) mode ändrades mest
 12.2) Varför?
-12.2.1)
+12.2.1) för mode kollar efter vilket värde som är det vanligaste
 
 13) Kan du beskriva en ”typisk spelare” med bara ett medelvärde? Motivera med ditt histogram.
 13.1) 

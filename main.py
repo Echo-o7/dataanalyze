@@ -9,6 +9,7 @@ from statistics import analyze_game_hours
 import random as ran
 import matplotlib.pyplot as plt
 import numpy as np
+import time
 
 print("Look at the code and choose your path")
 part_path = input("Path : ")
@@ -22,9 +23,20 @@ if part_path == "1":
 elif part_path == "2":
     game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistics.analyze_game_hours()
     print("Alla speltid :", game_hours)
+    time.sleep(3)
+    show_histogram(game_hours)
+    time.sleep(1)
     print("\nMedel speltiden :", game_hours_avrage)
+    time.sleep(2)
+    show_histogram(game_hours_avrage)
+    time.sleep(1)
     print("\nSpeltids median :", game_hours_middle)
+    time.sleep(2)
+    show_histogram(game_hours_middle)
+    time.sleep(1)
     print("\nVanligaste speltid :", game_hours_common)
+    time.sleep(2)
+    show_histogram(game_hours_common)
 elif part_path == "3":
     None
 print("")

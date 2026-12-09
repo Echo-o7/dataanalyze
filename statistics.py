@@ -14,4 +14,4 @@ def analyze_game_hours():
     game_hours_avrage = np.mean(game_hours)
     game_hours_middle = np.median(game_hours)
     game_hours_common = stats.mode(game_hours)
-    return game_hours, game_hours_avrage, game_hours_common, game_hours_middle
+    return game_hours, game_hours_avrage, game_hours_middle, game_hours_common
