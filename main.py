@@ -18,13 +18,13 @@ print("Look at the code and choose your path")
 part_path = input("Path : ")
 print("")
 
-if part_path == "1":
+if part_path == "1": #analyze_prices
     mean_price, median_price, common_price, standardDeviation = analyze_prices(bike_prices)
     print("Cyklarnas medelpris :", mean_price)
     print("\nCyklarnas medianpris:", median_price)
     print("\nCyklarnas typvärde :", common_price)
     print("\nCyklarnas standard deviation :", standardDeviation)
-elif part_path == "2":
+elif part_path == "2": # game_play_times & analyze_game_hours
     game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistiCS.analyze_game_hours()
     print("Alla speltid :", game_hours)
     time.sleep(3)
@@ -41,7 +41,7 @@ elif part_path == "2":
     print("\nVanligaste speltid :", game_hours_common)
     time.sleep(2)
     show_histogram(game_hours_common)
-elif part_path == "3":
+elif part_path == "3": #get_waiting_time
     wait_list_1 = data.get_waiting_time(17, np.random.randint(1, 5, 1), 200)
     print(wait_list_1)
     time.sleep(2)
@@ -51,7 +51,7 @@ elif part_path == "3":
     print(wait_list_2)
     time.sleep(2)
     show_histogram(wait_list_2)
-elif part_path == "4":
+elif part_path == "4": #get_speedrun_times & analyze_speedrun_times
     speedrun_times_1per, speedrun_times_5per, speedrun_times_10per, speedrun_times_25per, speedrun_times_50per, speedrun_times_75per, speedrun_times_90per, speedrun_times_95per, speedrun_times_99per = statistiCS.analyze_speedrun_times()
     print("1:e percentilen :", speedrun_times_1per)
     time.sleep(0.7)
