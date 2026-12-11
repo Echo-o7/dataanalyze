@@ -19,7 +19,7 @@
 15) Vilken attraktion hade störst standardavvikelse?
 15.1) Den andra attraktion har störst standardavvikelse
 15.2) Hur syns det i histogrammet?
-15.2.1)
+15.2.1) Hmmm, det går inte säga med säkerhet, för den är alltid lite annorlunda jämnfört med en annan gång
 
 16) Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
 16.1) 
