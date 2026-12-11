@@ -1,4 +1,6 @@
+import diagram
 from diagram import show_histogram
+from diagram import show_pizza_scatter
 import data
 from data import bike_prices
 from data import game_play_times
@@ -79,5 +81,12 @@ elif part_path == "4": #get_speedrun_times & analyze_speedrun_times
     time.sleep(0.7)
     print("100:e percentilen :", speedrun_times_100per)
 elif part_path == "5": #get_grades & get_pizza 
-    None
+    x = data.get_grades()
+    y = data.get_pizza()
+    time.sleep(0.5)
+    print("Antal poäng :", x)
+    time.sleep(2)
+    print("Antal pizzor :", y)
+    time.sleep(2)
+    show_pizza_scatter(x, y)
 print() 

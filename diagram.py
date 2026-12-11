@@ -8,6 +8,8 @@ def show_histogram(data):
     plt.xlabel("Värde")
     plt.ylabel("Antal")
     plt.show()
-def show_scatter(x, y):
+def show_pizza_scatter(x, y):
     plt.scatter(x, y)
+    plt.xlabel("Anal poäng")
+    plt.ylabel("Antal pizzor")
     plt.show()
