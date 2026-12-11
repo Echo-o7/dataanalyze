@@ -16,10 +16,11 @@ part_path = input("Path : ")
 print("")
 
 if part_path == "1":
-    mean_price, median_price, common_price = analyze_prices(bike_prices)
+    mean_price, median_price, common_price, standardDeviation = analyze_prices(bike_prices)
     print("Cyklarnas medelpris :", mean_price)
     print("\nCyklarnas medianpris:", median_price)
     print("\nCyklarnas typvärde :", common_price)
+    print("\nCyklarnas standard deviation :", standardDeviation)
 elif part_path == "2":
     game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistics.analyze_game_hours()
     print("Alla speltid :", game_hours)

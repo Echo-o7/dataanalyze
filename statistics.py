@@ -7,7 +7,8 @@ def analyze_prices(prices):
     average = np.mean(prices)
     middle = np.median(prices)
     common = stats.mode(prices)
-    return average, middle, common
+    standard = np.std(prices)
+    return average, middle, common, standard
 
 def analyze_game_hours():
     game_hours = data.game_play_times()

@@ -12,7 +12,7 @@
 13.1) Nej, för några spelare med hörge tider ändrar medelvärdet för alla spelare.
 
 14) Vad händer med typvärdet om många olika speltider förekommer lika ofta?
-14.1) Den väljer den lägsta/första som den kommer åt, som om 7 & 12 både förkommer 4 gånger, så kommer 7 at väljas över 12.
+14.1) Den väljer den lägsta/första som den kommer åt, som om 9 & 15 både förkommer 4 gånger, så kommer 7 at väljas över 12.
 
 -  2  -
 
