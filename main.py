@@ -1,10 +1,11 @@
-import diagram
 from diagram import show_histogram
 import data
 from data import bike_prices
 from data import game_play_times
 from data import get_waiting_time
 from data import get_speedrun_times
+from data import get_grades
+from data import get_pizza
 import statistiCS
 from statistiCS import analyze_prices
 from statistiCS import analyze_game_hours
@@ -77,4 +78,6 @@ elif part_path == "4": #get_speedrun_times & analyze_speedrun_times
     print("99:e percentilen :", speedrun_times_99per)
     time.sleep(0.7)
     print("100:e percentilen :", speedrun_times_100per)
-print()
+elif part_path == "5": #get_grades & get_pizza 
+    None
+print() 
