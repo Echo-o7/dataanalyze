@@ -5,10 +5,10 @@ from data import bike_prices
 from data import game_play_times
 from data import get_waiting_time
 from data import get_speedrun_times
-import statistics
-from statistics import analyze_prices
-from statistics import analyze_game_hours
-from statistics import analyze_speedrun_times
+import statistiCS
+from statistiCS import analyze_prices
+from statistiCS import analyze_game_hours
+from statistiCS import analyze_speedrun_times
 import random as ran
 import matplotlib.pyplot as plt
 import numpy as np
@@ -25,7 +25,7 @@ if part_path == "1":
     print("\nCyklarnas typvärde :", common_price)
     print("\nCyklarnas standard deviation :", standardDeviation)
 elif part_path == "2":
-    game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistics.analyze_game_hours()
+    game_hours, game_hours_avrage, game_hours_middle, game_hours_common = statistiCS.analyze_game_hours()
     print("Alla speltid :", game_hours)
     time.sleep(3)
     show_histogram(game_hours)
@@ -52,6 +52,22 @@ elif part_path == "3":
     time.sleep(2)
     show_histogram(wait_list_2)
 elif part_path == "4":
-    analyze_speedrun_times()
-    print("1:e percentilen :", )
+    speedrun_times_1per, speedrun_times_5per, speedrun_times_10per, speedrun_times_25per, speedrun_times_50per, speedrun_times_75per, speedrun_times_90per, speedrun_times_95per, speedrun_times_99per = statistiCS.analyze_speedrun_times()
+    print("1:e percentilen :", speedrun_times_1per)
+    time.sleep(0.7)
+    print("5:e percentilen :", speedrun_times_5per)
+    time.sleep(0.7)
+    print("10:e percentilen :", speedrun_times_10per)
+    time.sleep(0.7)
+    print("25:e percentilen :", speedrun_times_25per)
+    time.sleep(0.7)
+    print("50:e percentilen :", speedrun_times_50per)
+    time.sleep(0.7)
+    print("75:e percentilen :", speedrun_times_75per)
+    time.sleep(0.7)
+    print("90:e percentilen :", speedrun_times_90per)
+    time.sleep(0.7)
+    print("95:e percentilen :", speedrun_times_95per)
+    time.sleep(0.7)
+    print("99:e percentilen :", speedrun_times_99per)
 print("")
