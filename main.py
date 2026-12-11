@@ -39,5 +39,15 @@ elif part_path == "2":
     time.sleep(2)
     show_histogram(game_hours_common)
 elif part_path == "3":
+    wait_list_1 = data.get_waiting_time(17, np.random.randint(1, 5, 1), 200)
+    print(wait_list_1)
+    time.sleep(2)
+    show_histogram(wait_list_1)
+    time.sleep(0.5)
+    wait_list_2 = data.get_waiting_time(17, np.random.randint(7, 13, 1), 200)
+    print(wait_list_2)
+    time.sleep(2)
+    show_histogram(wait_list_2)
+elif part_path == "4":
     None
 print("")
