@@ -3,9 +3,12 @@ from diagram import show_histogram
 import data
 from data import bike_prices
 from data import game_play_times
+from data import get_waiting_time
+from data import get_speedrun_times
 import statistics
 from statistics import analyze_prices
 from statistics import analyze_game_hours
+from statistics import analyze_speedrun_times
 import random as ran
 import matplotlib.pyplot as plt
 import numpy as np
@@ -49,5 +52,6 @@ elif part_path == "3":
     time.sleep(2)
     show_histogram(wait_list_2)
 elif part_path == "4":
-    None
+    analyze_speedrun_times()
+    print("1:e percentilen :", )
 print("")

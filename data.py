@@ -10,5 +10,7 @@ def game_play_times():
 def get_waiting_time(mean, std, size):
     wait_times = np.random.normal(mean, std, size)
     return wait_times
-def speedrun_times():
-    None
+def get_speedrun_times():
+    speedrun_times = np.random.normal(110, 2, 125)
+    speedrun_times = np.append(speedrun_times, [np.random.normal(130, 4, 75)])
+    return speedrun_times
