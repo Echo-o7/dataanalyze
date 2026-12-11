@@ -55,7 +55,9 @@ elif part_path == "3": #get_waiting_time
     time.sleep(2)
     show_histogram(wait_list_2)
 elif part_path == "4": #get_speedrun_times & analyze_speedrun_times
-    speedrun_times_1per, speedrun_times_5per, speedrun_times_10per, speedrun_times_25per, speedrun_times_50per, speedrun_times_75per, speedrun_times_90per, speedrun_times_95per, speedrun_times_99per = statistiCS.analyze_speedrun_times()
+    speedrun_times_01per, speedrun_times_1per, speedrun_times_5per, speedrun_times_10per, speedrun_times_25per, speedrun_times_50per, speedrun_times_75per, speedrun_times_90per, speedrun_times_95per, speedrun_times_99per, speedrun_times_100per = statistiCS.analyze_speedrun_times()
+    print("0.1:e percentilen :", speedrun_times_01per)
+    time.sleep(0.7)
     print("1:e percentilen :", speedrun_times_1per)
     time.sleep(0.7)
     print("5:e percentilen :", speedrun_times_5per)
@@ -73,4 +75,6 @@ elif part_path == "4": #get_speedrun_times & analyze_speedrun_times
     print("95:e percentilen :", speedrun_times_95per)
     time.sleep(0.7)
     print("99:e percentilen :", speedrun_times_99per)
+    time.sleep(0.7)
+    print("100:e percentilen :", speedrun_times_100per)
 print()

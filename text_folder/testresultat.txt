@@ -22,12 +22,12 @@
 15.2.1) Hmmm, det går inte säga med säkerhet, för den är alltid lite annorlunda jämnfört med en annan gång
 
 16) Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
-16.1) 
+16.1) För ena tar ungefär samma tid varje gång, medan den andra kan ta kort tid första gången och lång tid den andra gångerna att komma till.
 
 17) Vilken tid måste en spelare ungefär klara för att tillhöra de snabbaste 10 procenten?
-17.1) 
+17.1) Spelaren måste klara spelet på ungefär 108 sekunder för att komma med i top 10% av spelare i hastighet
 17.2) Vilken percentil använde du?
-17.2.1)
+17.2.1) jag använde 10:e percentilen, vilket är 10% of speedruns
 
 18) Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
 18.1) 
