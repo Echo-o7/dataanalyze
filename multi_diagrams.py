@@ -3,10 +3,10 @@ import numpy
 import data
 
 print("You know the deal, give me a path")
-path = input("Path ", input, " it is this time")
+path = input("Path : ") 
 if path == "1":
-    queue1 = data.get_waiting_times(15, 3, 200)
-    queue2 = data.get_waiting_times(15, 20, 200)
+    queue1 = data.get_waiting_time(15, 3, 200)
+    queue2 = data.get_waiting_time(15, 20, 200)
 
     queue1 = numpy.clip(queue1, 0, None)
     queue2 = numpy.clip(queue2, 0, None)
@@ -20,3 +20,5 @@ if path == "1":
     ax[1].set_title("Standardavvikelse 20")
 
     plt.show()
+elif path == "2":
+    None
