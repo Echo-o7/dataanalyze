@@ -30,7 +30,7 @@
 17.2.1) jag använde 10:e percentilen, vilket är 10% of speedruns
 
 18) Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
-18.1) 2->5 | 
+18.1) 2->5 | det ökade lite, men inte med mycket. Det ökade med ungefär 3 sekunder i medelvärde, vilket jag fick av att köra programmet 6 gånger, 3 gång var.
 
 -  3  -
 
